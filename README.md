@@ -6,7 +6,6 @@ Repositório destinado à **Avaliação 2** da disciplina **Frameworks Modernos 
 
 - **Ryller Brito Pereira**
 - **Kaila Giovanna A. M. da Silva**
-- **CARLA EDUARDA A. IZIDORIO**
 
 ---
 
